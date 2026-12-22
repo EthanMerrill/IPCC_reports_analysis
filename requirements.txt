@@ -29,7 +29,7 @@ sklearn==0.0
 threadpoolctl==2.2.0
 tika==1.24
 tokenizers==0.10.3
-tqdm==4.62.1
+tqdm==4.66.3
 transformers==4.9.2
 typing-extensions==3.10.0.0
 urllib3==1.26.6
